@@ -5,7 +5,7 @@ Tickets pequeños, ordenados. Cada lección puede usar uno como práctica. Marca
 - [x] T-01 · Scaffold del proyecto (package.json, tsconfig, eslint, vitest, git init, README).
 - [x] T-02 · Servidor HTTP con endpoint de health (`GET /health`).
 - [x] T-03 · Registro de usuario (`POST /auth/register`) con validación y hash de password.
-- [ ] T-04 · Login + logout con JWT en cookie httpOnly (`POST /auth/login`, `POST /auth/logout`).
+- [x] T-04 · Login + logout con JWT en cookie httpOnly (`POST /auth/login`, `POST /auth/logout`).
 - [ ] T-05 · Middleware de auth que protege rutas.
 - [ ] T-06 · CRUD de tareas (`POST/GET/PATCH/DELETE /tasks`) por usuario autenticado.
 - [ ] T-07 · Persistencia SQLite + migraciones iniciales.
