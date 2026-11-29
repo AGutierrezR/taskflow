@@ -2,7 +2,7 @@
 
 Tickets pequeños, ordenados. Cada lección puede usar uno como práctica. Marca los hechos.
 
-- [ ] T-01 · Scaffold del proyecto (package.json, tsconfig, eslint, vitest, git init, README).
+- [x] T-01 · Scaffold del proyecto (package.json, tsconfig, eslint, vitest, git init, README).
 - [ ] T-02 · Servidor HTTP con endpoint de health (`GET /health`).
 - [ ] T-03 · Registro de usuario (`POST /auth/register`) con validación y hash de password.
 - [ ] T-04 · Login + logout con JWT en cookie httpOnly (`POST /auth/login`, `POST /auth/logout`).
